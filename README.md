@@ -168,8 +168,7 @@ project/
 
 ## Authors
 
-- **Name:** [Your Full Name]
-- **Student ID:** [Your ID]
-- **Course:** Object-Oriented Programming — [Course Code]
-- **University:** [Your University]
-- **Instructor:** [Instructor Name]
+- **Name:** [Ahmed Atalla]
+- **Student ID:** [11164]
+- **Course:** foundation of programming in c++
+- **Instructor:** [mostafa ashraf]
